@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: fagram
+Label: FAgram Github Apt Repo
+Suite: stable
+Codename: bionic
+Date: Sun, 29 Nov 2026 12:46:47 UTC
+Architectures: amd64
+Components: main
+Description: fagram x64 github Apt repository
+MD5Sum:
+ 2a86bac56bb8e03277aee729a20ed824 388 main/binary-amd64/Packages
+ 8b117412becc8dcfb767affef1e9be77 302 main/binary-amd64/Packages.gz
+ ec7cb63bfb418a68aca55c2497b39677 143 main/binary-amd64/Release
+SHA1:
+ 497f1e49d8ce0941e32a9dcff9369d5ddcdccfcc 388 main/binary-amd64/Packages
+ 51f009af97c535bcfbdf3a27bbe9be11067ef9b9 302 main/binary-amd64/Packages.gz
+ eb36b84dd08eddde3428a164748a1e744f6583ec 143 main/binary-amd64/Release
+SHA256:
+ 1ea6389beee6d42f14cefa0da9f7ae6c1e2024c3a9667980469d2a3b1abf491e 388 main/binary-amd64/Packages
+ 3414d9f08ce430dc461de10a06f1c202c37725aaad4f58f2ceee3cea6e652f0e 302 main/binary-amd64/Packages.gz
+ 822cf6e50e5f46aaae158caab1e4e1c0e5212a74f19ab0a989f7e711f5b604f4 143 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQEzBAEBCgAdFiEEuA/CRpHemKgsuHH/C/adjcgLvi4FAmsMHrcACgkQC/adjcgL
+vi5w7Af/eqHgTyexWNVYJV4EQagKLEdOdNT15EQgfbpbasNJ7XbUxyPOUDk86mr4
+8UpzzECmF/ZyDZ0t0FzEBXY8loJCf5tSCzxu1QUhJ178I/n05tqIiZKx6MS1vYrz
+rME135CF2NWfuYWMh9A1Wg8tUBocXLWtML73zXIL17cN8RJrchXHgNEXzuoP5JM7
+8sun3GLD90kE6qIsF8Vwq42J2cJInKepFi/9MpczVErVw435vuKxNy0qZLc+8Md6
+AcA+0VVuKaS5EdTGc591liLCL4NHOW7JhvVEecx7j6xHAaO0Q4zRWogwV6uCQJCB
+qfzUJsjXETmdzUTwWQ2z77jhDvJxdw==
+=AjGn
+-----END PGP SIGNATURE-----

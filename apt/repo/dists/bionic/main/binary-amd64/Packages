@@ -1,0 +1,13 @@
+Package: fagram
+Architecture: amd64
+Maintainer: @burhanverse
+Version: 2.6.1
+Priority: 0
+Section: utils
+Filename: pool/main/f/fagram/fagram_2.6.1_amd64.deb
+Size: 99271068
+SHA256: 5a9068f0286cfd83e74919ece20ddc8727f178f6b500593819641e3726e69863
+SHA1: 8fc83fb2eab9b67eaba2917fa1d40d144e07cab4
+MD5sum: 2d2b4199ade58367592b49d709d426f3
+Description: FAgram Desktop is a custom Telegram client
+
